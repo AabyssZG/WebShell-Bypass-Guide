@@ -79,18 +79,18 @@
 
 ## 3# 相关说明
 
-本手册由渊龙Sec安全团队的 [`@AabyssZG`](https://github.com/AabyssZG) 和 [`@塔菲`](https://github.com/thebatmanfuture) 师傅共同整理
+本手册由渊龙Sec安全团队的 [`@AabyssZG`](https://github.com/AabyssZG) 整理
 
 1. **本资料仅供学习参考，严禁使用者进行未授权渗透测试！**
 2. **部分免杀思路来自互联网，欢迎各位师傅和我交流。**
 3. **本文为内部参考资料，仅作学习交流，严禁任何形式的转载。**
-4. **本文档内容为完整版，由渊龙Sec安全团队成员 `AabyssZG` 和 `塔菲` 师傅共同编写。**
+4. **本文档内容为完整版，由渊龙Sec安全团队成员 `AabyssZG` 编写。**
 
 **关于学习交流以及问题的解决**
 
-![微信群](./img/WeChat.jpg)
+![微信群](./img/AabyssBot.jpg)
 
-如果微信群已满200人，请加微信号 `chunshangchunshu_` 邀请入群即可
+如果微信群已满200人，请加微信号 `AabyssBot` 邀请入群即可
 
 ## 4# 感谢各位师傅
 
