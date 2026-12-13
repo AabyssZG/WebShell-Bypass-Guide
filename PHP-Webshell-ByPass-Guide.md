@@ -159,7 +159,7 @@ echo $str1.$str2;    //helloworld
 
 特别是 `xor` 异或运算符，在一些场合需要用到
 
-![xor.png](https://blog.zgsec.cn/usr/uploads/2023/03/2340198249.png)
+![xor.png](./img/PHP-Webshell-ByPass-Guide/2340198249.png)
 
 ### 0.5 常量
 
@@ -802,7 +802,7 @@ echo json_encode($res);
 
 ## 7# PHP过滤器
 
-![PHP过滤器.png](https://blog.zgsec.cn/usr/uploads/2023/03/2236941522.png)
+![PHP过滤器.png](./img/PHP-Webshell-ByPass-Guide/2236941522.png)
 
 
 ## 8# PHP特性利用
@@ -1124,25 +1124,25 @@ a=1&b=-phpinfo()-&c=2
 
 #### 牧云Webshell检测引擎：
 
-![CT绕过截图.png](https://blog.zgsec.cn/usr/uploads/2023/03/1771975426.png)
+![CT绕过截图.png](./img/PHP-Webshell-ByPass-Guide/1771975426.png)
 
 #### 微步在线云沙箱：
 
-![微步绕过.png](https://blog.zgsec.cn/usr/uploads/2023/03/3763177419.png)
+![微步绕过.png](./img/PHP-Webshell-ByPass-Guide/3763177419.png)
 
-![微步绕过检测.png](https://blog.zgsec.cn/usr/uploads/2023/03/3675903.png)
+![微步绕过检测.png](./img/PHP-Webshell-ByPass-Guide/3675903.png)
 
 #### 河马WebShell在线查杀：
 
-![河马绕过.png](https://blog.zgsec.cn/usr/uploads/2023/03/3656310788.png)
+![河马绕过.png](./img/PHP-Webshell-ByPass-Guide/3656310788.png)
 
 #### 百度WEBDIR+在线查杀：
 
-![百度绕过.png](https://blog.zgsec.cn/usr/uploads/2023/03/725947212.png)
+![百度绕过.png](./img/PHP-Webshell-ByPass-Guide/725947212.png)
 
 #### 大名鼎鼎的VirusTotal：
 
-![VT绕过.png](https://blog.zgsec.cn/usr/uploads/2023/03/2093982005.png)
+![VT绕过.png](./img/PHP-Webshell-ByPass-Guide/2093982005.png)
 
 ## 0# 免杀思路概述
 
@@ -1161,7 +1161,7 @@ a=1&b=-phpinfo()-&c=2
 
 而对于最常见也是最简单的WebShell，即一句话木马，都是以下形式存在的：
 
-![WebShell基本构造.png](https://blog.zgsec.cn/usr/uploads/2023/03/1615821851.png)
+![WebShell基本构造.png](./img/PHP-Webshell-ByPass-Guide/1615821851.png)
 
 **而我们要做的是：通过PHP语言的动态特性，灵活利用各种PHP函数和特性，混淆和变形中间两部分内容，从而达到免杀**
 
@@ -1741,7 +1741,7 @@ system('whoami');
 ```
 直接用 Godzilla 哥斯拉来连接，如下：
 
-![魔改连接哥斯拉.png](https://blog.zgsec.cn/usr/uploads/2023/06/432722789.png)
+![魔改连接哥斯拉.png](./img/PHP-Webshell-ByPass-Guide/432722789.png)
 
 当然这里使用到 `assert` 高危函数，只能用于 `php` 在 `5.*` 的版本，相关姿势读者不妨自行拓展一下哈哈~
 
@@ -1749,9 +1749,9 @@ system('whoami');
 
 这个免杀马是最近捕获到的，可以轻松过D盾、阿里云等一众查杀引擎~
 
-![ll0sxg0e.png](https://blog.zgsec.cn/usr/uploads/2023/08/3308306080.png)
+![ll0sxg0e.png](./img/PHP-Webshell-ByPass-Guide/3308306080.png)
 
-![ll0sx462.png](https://blog.zgsec.cn/usr/uploads/2023/08/3184468024.png)
+![ll0sx462.png](./img/PHP-Webshell-ByPass-Guide/3184468024.png)
 
 这个样例使用了字符串截取+编解码转换+参数回调的手法，成功规避了正则匹配式，具有实战意义
 
@@ -1828,14 +1828,14 @@ function Xt(){
 
 所以结合来看，我们先要生成16进制的字符串：
 
-![whoami转十六进制.png](https://blog.zgsec.cn/usr/uploads/2023/08/3506909610.png)
+![whoami转十六进制.png](./img/PHP-Webshell-ByPass-Guide/3506909610.png)
 
 但眼尖的师傅可能会发现，为什么最前面要加个 `a` 以及最后面要加个 `b` 呢？
 那是因为上面有 `substr()` 函数啊，会删掉前 `num` 个字符和后 `num` 个字符（截取中间部分的内容），小傻瓜~所以现在懂了吗？
 
 所以整体参数的传参流程如下：
 
-![参数传参流程.png](https://blog.zgsec.cn/usr/uploads/2023/08/4099814745.png)
+![参数传参流程.png](./img/PHP-Webshell-ByPass-Guide/4099814745.png)
 
 - 刚开始传入参数：`num`=`2`，`Qxi*37yz`=`6173797374656d282777686f616d6927293b62`
 - 第一步：先根据 `substr()`，从num=2开始截取到倒数第2位，于是 `Qxi*37yz` 便等于 `73797374656d282777686f616d6927293b`
@@ -1870,7 +1870,7 @@ response = requests.post('http://your-target-url/path-to-php-file.php', data={
 print(response.text)
 ```
 
-![样例二成功执行命令.png](https://blog.zgsec.cn/usr/uploads/2023/08/2146327561.png)
+![样例二成功执行命令.png](./img/PHP-Webshell-ByPass-Guide/2146327561.png)
 
 ### 12.3 样例三
 
@@ -2072,7 +2072,7 @@ Content-Length: 0
 
 在返回包中可以看到服务器生成的 `Token` 值和 `Cookie` 值
 
-![样例三-1.png](https://blog.zgsec.cn/usr/uploads/2023/09/3979805148.png)
+![样例三-1.png](./img/PHP-Webshell-ByPass-Guide/3979805148.png)
 
 #### 12.3.2 第二步，得到X-CSRF-TOKEN
 
@@ -2090,7 +2090,7 @@ token=a2b3fca92539495e&out=c3lzdGVtKCd3aG9hbWknKTsg
 
 然后通过上文写的解密PHP，通过第一步获得的 `Token` 值和最终Base64加密后的字符串 `c3lzdGVtKCd3aG9hbWknKTsg`，拿到得到 `X-CSRF-TOKEN`
 
-![样例三-2.png](https://blog.zgsec.cn/usr/uploads/2023/09/1178498786.png)
+![样例三-2.png](./img/PHP-Webshell-ByPass-Guide/1178498786.png)
 
  **注：这不是对WebShell发包，而是我上面写的解密PHP `decode.php` 来进行解密** 
 
@@ -2111,7 +2111,7 @@ Content-Length: 0
 
 可以看到，成功执行系统命令 `whoami` 了
 
-![样例三-3.png](https://blog.zgsec.cn/usr/uploads/2023/09/3688888416.png)
+![样例三-3.png](./img/PHP-Webshell-ByPass-Guide/3688888416.png)
 
 所以你学废了吗？更多有趣的WebShell免杀案例等我后续更新~
 
@@ -2128,5 +2128,5 @@ Content-Length: 0
 
 最后，也欢迎各位师傅关注我们团队公众号啦
 
-![微信公众号.png](https://blog.zgsec.cn/usr/uploads/2023/11/55464641.png)
+![微信公众号.png](./img/PHP-Webshell-ByPass-Guide/55464641.png)
 
