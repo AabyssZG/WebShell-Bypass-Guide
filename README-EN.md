@@ -25,7 +25,7 @@ This guide is open source. Repository: [WebShell-Bypass-Guide/PHP-Webshell-ByPas
 
 English version: [WebShell-Bypass-Guide/PHP-Webshell-ByPass-Guide-EN.md](/PHP-Webshell-ByPass-Guide-EN.md)
 
-**Guide version: V1.6.0-2026/12/13**
+**Guide version: V1.4.9-2025/01/10**
 
 This is a guide that teaches you PHP webshell bypass techniques from scratch. I will also iterate and update it in our internal group.
 
@@ -81,18 +81,18 @@ You are also welcome to follow our team's WeChat official account.
 
 ## 3# Notes
 
-This guide is jointly compiled by [`@AabyssZG`](https://github.com/AabyssZG) and [`@塔菲 (Tafei)`](https://github.com/thebatmanfuture) of the YuanlongSec Security Team.
+This guide is compiled by [`@AabyssZG`](https://github.com/AabyssZG) of the YuanlongSec Security Team.
 
 1. **This material is for learning and reference only. Unauthorized penetration testing is strictly prohibited!**
 2. **Some bypass ideas come from the internet. Everyone is welcome to exchange ideas with me.**
 3. **This document is internal reference material, for learning and exchange only. Reposting in any form is strictly prohibited.**
-4. **This document is the complete version, jointly written by `AabyssZG` and `Tafei`, members of the YuanlongSec security team.**
+4. **This document is the complete version, written by `AabyssZG`, a member of the YuanlongSec security team.**
 
 **About learning, discussion, and problem solving**
 
-![WeChat group](./img/WeChat.jpg)
+![WeChat group](./img/AabyssBot.jpg)
 
-If the WeChat group has reached 200 members, add the WeChat account `chunshangchunshu_` to be invited to the group.
+If the WeChat group has reached 200 members, add the WeChat account `AabyssBot` to be invited to the group.
 
 ## 4# Thanks to All Contributors
 
